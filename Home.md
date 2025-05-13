@@ -24,11 +24,4 @@ Un sitio web moderno para una pinturería, con navegación intuitiva, secciones 
 - [Guía para desarrolladores](../Guia-para-desarrolladores)
 - [Roadmap](../Roadmap)
 - [Créditos](../Creditos)
-# ⚙️ Instalación y ejecución
-
-## 🔁 Clonación del repositorio
-
-```bash
-git clone https://github.com/SergioHerrera22/sago-pintureria.git
-cd sago-pintureria
 
