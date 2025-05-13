@@ -1,5 +1,3 @@
-# ⚙️ Instalación y ejecución
-
 ## 🔁 Clonación del repositorio
 
 ```bash
