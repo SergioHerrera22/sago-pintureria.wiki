@@ -1,5 +1,3 @@
-# 🚧 Roadmap
-
 ## ✅ Hecho
 - Estructura HTML completa
 - Diseño responsivo con Bootstrap
